@@ -1,0 +1,12 @@
+# 仮想環境（各自の PC で作る）
+.venv/
+
+# 秘密情報（API キーなど）
+.env
+
+# Python が自動で作るファイル
+__pycache__/
+
+# アプリが保存するデータ
+data/*.json
+data/*.csv
